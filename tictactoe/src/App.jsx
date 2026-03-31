@@ -7,7 +7,9 @@ function Square({ value, onSquareClick }) {
 function Board({ xIsNext, squares, onPlay }) {
   const winner = calculateWinner(squares);
   let status;
-  if (winner) {
+  if (winner == '-') {
+    status = "Draw"
+  } else if (winner) {
     status = "Winner: " + winner;
   } else {
     status = "Next player: " + (xIsNext ? "X" : "O");
@@ -110,5 +112,10 @@ function calculateWinner(squares) {
         return squares[a];
       }
     }
+
+    if (squares[0] && squares[1] && squares[2] && squares[3] && squares[4] && squares[5] && squares[6] && squares[7] && squares[8]) {
+      return '-';
+    }
+
     return null;
   }
