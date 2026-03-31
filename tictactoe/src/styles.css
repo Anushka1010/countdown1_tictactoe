@@ -6,6 +6,10 @@ body {
   font-family: sans-serif;
   margin: 20px;
   padding: 0;
+  /* Added below to ensure board is always centered*/
+  display: flex;
+  justify-content: center;
+  align-items:center;
 }
 
 h1 {
@@ -52,23 +56,30 @@ ul {
 
 body {
   font-family: sans-serif;
+  /* Made it so the status is centered to the board */
+  color: #0e61ba;
+  text-align: center;
   margin: 20px;
   padding: 0;
 }
 
 .square {
-  background: #fff;
-  border: 1px solid #999;
+  /* changed colors */
+  background: #87aed8;
+  border: 1px solid #5a5959;
   float: left;
-  font-size: 24px;
+  font-size: 34px;
   font-weight: bold;
-  line-height: 34px;
-  height: 34px;
+  /* added color */
+  color: #0e61ba;
+  line-height: 50px;
+  /* changed sizes */
+  height: 50px;
   margin-right: -1px;
   margin-top: -1px;
   padding: 0;
   text-align: center;
-  width: 34px;
+  width: 50px;
 }
 
 .board-row:after {
